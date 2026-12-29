@@ -314,7 +314,7 @@ wheels = [
 
 [[package]]
 name = "flet"
-version = "1.0.5"
+version = "1.2.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "httpx", marker = "sys_platform != 'emscripten'" },
@@ -322,9 +322,9 @@ dependencies = [
     { name = "oauthlib", marker = "sys_platform != 'emscripten'" },
     { name = "repath" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/28/bf/d9d431e784f293e707d3a1de79b0b7a07e1792b4c672064dc9b5ca27ce7a/flet-1.0.5.tar.gz", hash = "sha256:95a078c0259b56a2d08c772555e53c8ffd24496ba0a319e24bdf7a9f05ad5fe9", size = 574093, upload-time = "2026-10-21T20:43:22.8Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/27/63/dfb116484d9cb04e0bf675caa7941df1958fb8c634aeef6cc87674183909/flet-1.2.2.tar.gz", hash = "sha256:ffe072c0fae897931e87bc05bb0ff4351a5b328d132b54a7ebe453b8ca183a30", size = 764972, upload-time = "2026-12-27T17:38:28.876Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e3/67/333cf0beba13d97a18d4c69865b33f20e5bd4826d7ffd282b45360f8ae08/flet-1.0.5-py3-none-any.whl", hash = "sha256:1bfde51f557af24cafce8092afdaf80fb778ec9d03fdf343ca46b5f0a7af2bbf", size = 635817, upload-time = "2026-10-21T20:43:21.323Z" },
+    { url = "https://files.pythonhosted.org/packages/01/95/a618f445e9e57b9822d1a8324403898000b006f021c589699ed489f3a532/flet-1.2.2-py3-none-any.whl", hash = "sha256:cc4d92d582c32db7bd4362da0b23cb6a658c14072e717a267de032832469036f", size = 745528, upload-time = "2026-12-27T17:38:27.689Z" },
 ]
 
 [[package]]
@@ -778,7 +778,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "customtkinter", marker = "extra == 'tkinter'", specifier = "==6.0.0" },
-    { name = "flet", marker = "extra == 'flet'", specifier = "==1.0.5" },
+    { name = "flet", marker = "extra == 'flet'", specifier = "==1.2.2" },
     { name = "nicegui", extras = ["native"], marker = "extra == 'nicegui'", specifier = "==3.18.0" },
     { name = "page-refresher", extras = ["tkinter", "flet", "nicegui"], marker = "extra == 'all'" },
     { name = "playwright", marker = "extra == 'playwright'", specifier = "==1.64.1" },
